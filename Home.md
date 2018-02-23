@@ -8,7 +8,7 @@ Woodcoin does not have a halving process, such as Bitcoin, Litecoin or most othe
 
 Crucial to the financial application and stability of a cryptocurrency is the rewards schedule, or the release schedule. This can also be called the money supply inflation schedule. With public encryption, this schedule is not private or discretionary, but is planned in advance and is verifiable and audited (regulated) by all participants. Satoshi chose a model that very roughly simulated the mining of a nonrenewable resource. [...] These are the properties that we want to improve with a logarithmic launch coin.
 
-The use of the logarithmic model also effectively extends the time frame in which a viable block reward subsidy will exist for many decades, although it is difficult to predict whether the Woodcoin network will exist at the end of this projected formula. More information can be found in [white paper Woodcoin http://www.woodcoin.com.br/dawloard%20woodcoin/Apresenta%C3%A7%C3%A3o%20Woodcoin.pdf]
+The use of the logarithmic model also effectively extends the time frame in which a viable block reward subsidy will exist for many decades, although it is difficult to predict whether the Woodcoin network will exist at the end of this projected formula. More information can be found in [white paper Woodcoin [White Paper Woodcoin](http://www.woodcoin.com.br/dawloard%20woodcoin/Apresenta%C3%A7%C3%A3o%20Woodcoin.pdf)]
 
 Transactions
 A peer-to-peer network similar to bitcoin's deals with transactions, balances and the issuance of Woodcoin through skein, the proof scheme of work.
